@@ -1,0 +1,31 @@
+{"id":"feed-001","source":"github_trending","title":"OpenTelemetry Semantic Conventions","category":"open_source","tags":["observability","telemetry","instrumentation"],"url":"https://github.com/open-telemetry/opentelemetry-specification"}
+{"id":"feed-002","source":"github_trending","title":"TraceRoot - distributed tracing tooling","category":"open_source","tags":["observability","tracing","vendor-neutral"],"url":"https://github.com/example/TraceRoot"}
+{"id":"feed-003","source":"github_trending","title":"OpenTelemetry Collector Extensions","category":"open_source","tags":["otel","collector","data-pipelines"],"url":"https://github.com/open-telemetry/opentelemetry-collector-contrib"}
+{"id":"feed-004","source":"github_trending","title":"Prometheus Alerting Rule Generator","category":"open_source","tags":["monitoring","alerts","devtools"],"url":"https://github.com/example/AlertRuleGen"}
+{"id":"feed-005","source":"github_trending","title":"Sentry SDKs - error context enrichment","category":"open_source","tags":["error-tracking","debugging","sdk"],"url":"https://github.com/getsentry/sentry"}
+{"id":"feed-006","source":"reddit","title":"Observability AI is rising","category":"discussion","tags":["observability","ai","incident"],"url":null}
+{"id":"feed-007","source":"devpost","title":"AI Agents Hackathon: Observability Copilot","category":"hackathon","tags":["AI","agents","observability"],"url":null}
+{"id":"feed-008","source":"devpost","title":"Telemetry + LLM Incident Summarizer","category":"hackathon","tags":["llm","summarization","incident-response"],"url":null}
+{"id":"feed-009","source":"github_trending","title":"CrewAI-style multi-agent orchestration (lightweight)","category":"learning","tags":["ai","agents","workflow"],"url":"https://github.com/example/CrewAI"}
+{"id":"feed-010","source":"github_trending","title":"LangGraph - agent state machines","category":"learning","tags":["ai","agents","state"],"url":"https://github.com/langchain-ai/langgraph"}
+{"id":"feed-011","source":"github_trending","title":"JobAutoApply: resume-to-job matching","category":"startup","tags":["career","nlp","automation"],"url":"https://github.com/example/JobAutoApply"}
+{"id":"feed-012","source":"github_trending","title":"OpenTelemetry-to-LLM Root Cause Prototype","category":"open_source","tags":["otel","llm","root-cause"],"url":"https://github.com/example/OTEL_RCA"}
+{"id":"feed-013","source":"github_trending","title":"Security telemetry: audit-log anomaly detection","category":"open_source","tags":["security","telemetry","anomaly"],"url":"https://github.com/example/audit-anomaly"}
+{"id":"feed-014","source":"github_trending","title":"Developer experience: SLO-to-Action playbooks","category":"open_source","tags":["slo","reliability","automation"],"url":"https://github.com/example/SLO_Playbooks"}
+{"id":"feed-015","source":"reddit","title":"LLM observability: tracing prompts & costs","category":"discussion","tags":["llm","observability","cost"],"url":null}
+{"id":"feed-016","source":"devpost","title":"Build a cost-aware LLM monitoring dashboard","category":"hackathon","tags":["finops","llm","dashboard"],"url":null}
+{"id":"feed-017","source":"github_trending","title":"Vector-less semantic search over logs (BM25 + re-ranking)","category":"open_source","tags":["logs","search","ranking"],"url":"https://github.com/example/log-search"}
+{"id":"feed-018","source":"github_trending","title":"Feature-flag analytics for reliability","category":"open_source","tags":["feature-flags","experiments","reliability"],"url":"https://github.com/example/flag-analytics"}
+{"id":"feed-019","source":"github_trending","title":"README-driven contribution discovery","category":"open_source","tags":["oss","good-first-issue","automation"],"url":"https://github.com/example/oss-contrib-discovery"}
+{"id":"feed-020","source":"devpost","title":"OSS Contribution Finder using LLM summaries","category":"hackathon","tags":["oss","llm","matching"],"url":null}
+{"id":"feed-021","source":"github_trending","title":"Synthetic monitoring with browser automation","category":"open_source","tags":["synthetic","monitoring","automation"],"url":"https://github.com/example/synthetic"}
+{"id":"feed-022","source":"github_trending","title":"Incident timeline generator from traces","category":"open_source","tags":["incident","timeline","traces"],"url":"https://github.com/example/timeline"}
+{"id":"feed-023","source":"github_trending","title":"GitHub Activity Insights for teams","category":"open_source","tags":["github","analytics","team"],"url":"https://github.com/example/github-activity-insights"}
+{"id":"feed-024","source":"reddit","title":"Bounties trending: PRs that improve docs + DX","category":"discussion","tags":["bounty","docs","developer-experience"],"url":null}
+{"id":"feed-025","source":"devpost","title":"Telemetry-driven LLM demo for debugging","category":"hackathon","tags":["telemetry","debugging","demo"],"url":null}
+{"id":"feed-026","source":"github_trending","title":"Job matching from GitHub portfolio (no CV upload)","category":"startup","tags":["career","github","matching"],"url":"https://github.com/example/portfolio-matching"}
+{"id":"feed-027","source":"github_trending","title":"OpenTelemetry instrumentation for background jobs","category":"open_source","tags":["otel","background-jobs","instrumentation"],"url":"https://github.com/example/otel-jobs"}
+{"id":"feed-028","source":"github_trending","title":"SLO breach predictor (baseline model)","category":"open_source","tags":["slo","ml","predict"],"url":"https://github.com/example/slo-predictor"}
+{"id":"feed-029","source":"devpost","title":"Build an SLO assistant that turns metrics into actions","category":"hackathon","tags":["slo","assistant","actions"],"url":null}
+{"id":"feed-030","source":"github_trending","title":"Observability knowledge base + RAG-lite","category":"learning","tags":["observability","docs","rag"],"url":"https://github.com/example/obs-kb"}
+
